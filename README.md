@@ -16,7 +16,19 @@ I work in a warehouse operation, where I started out in a support role. While th
 
 ## Tech stack
 
-<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,cs,dotnet,postgres,docker,git,github&perline=12" alt="Angular, TypeScript, JavaScript, HTML, CSS, Sass, C#, .NET, PostgreSQL, Docker, Git, GitHub">
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass" alt="Angular, TypeScript, JavaScript, HTML, CSS, Sass">
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet" alt="C#, .NET">
+
+ASP.NET Core · Entity Framework Core
+
+**Database and tools**
+
+<img src="https://skillicons.dev/icons?i=postgres,docker,git,github" alt="PostgreSQL, Docker, Git, GitHub">
 
 ## Get in touch
 
