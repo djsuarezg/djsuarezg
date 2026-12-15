@@ -4,21 +4,32 @@ Full-Stack Software Engineer from Ecuador. I build web apps with Angular, React,
 
 ## Projects
 
-**[SorterHome](https://github.com/djsuarezg/sorter-home)**: a web app to plan storage rooms on a real-scale floor plan, stack containers and track every item inside them.
-
-- Frontend: Angular, TypeScript, SVG
-- Backend: ASP.NET Core (.NET 10), PostgreSQL, Entity Framework Core, Docker
-- Next: connecting both sides, CI with GitHub Actions and deploy to Azure
-
-**[Viaja con Daniela](https://www.viajacondanielapr.com)**: a website I built for a travel agency. It has a public landing page with a photo slideshow, a trips carousel and trip detail pages, plus an admin panel with login where the owner creates, orders and edits trips and uploads images.
-
-- Next.js, React, TypeScript, Tailwind CSS
-- Prisma with PostgreSQL (Neon), image storage with Vercel Blob
-- Deployed on Vercel
-
-<a href="https://www.viajacondanielapr.com">
-  <img src="images/viajacondanielapr.png" alt="Viaja con Daniela website" width="700">
-</a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/djsuarezg/sorter-home">
+        <img src="images/sorterhome.png" alt="SorterHome room plan" width="100%">
+      </a>
+      <h3><a href="https://github.com/djsuarezg/sorter-home">SorterHome</a></h3>
+      A web app to plan storage rooms on a real-scale floor plan, stack containers and track every item inside them.
+      <br><br>
+      <b>Stack:</b> Angular, TypeScript, SVG, ASP.NET Core (.NET 10), PostgreSQL, Entity Framework Core, Docker
+      <br><br>
+      <b>Status:</b> in progress. Frontend and API are working; next are connecting both sides, CI and deploy to Azure.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://www.viajacondanielapr.com">
+        <img src="images/viajacondanielapr.png" alt="Viaja con Daniela website" width="100%">
+      </a>
+      <h3><a href="https://www.viajacondanielapr.com">Viaja con Daniela</a></h3>
+      A website I built for a travel agency: public landing page with a photo slideshow, trips carousel and trip detail pages, plus an admin panel with login to create, order and edit trips and upload images.
+      <br><br>
+      <b>Stack:</b> Next.js, React, TypeScript, Tailwind CSS, Prisma, PostgreSQL (Neon), Vercel Blob
+      <br><br>
+      <b>Status:</b> live, deployed on Vercel.
+    </td>
+  </tr>
+</table>
 
 ## Background
 
