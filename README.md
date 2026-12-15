@@ -16,9 +16,7 @@ I work in a warehouse operation, where I started out in a support role. While th
 
 ## Tech stack
 
-- **Frontend:** Angular, TypeScript, JavaScript, HTML, SCSS
-- **Backend:** C#, ASP.NET Core, Entity Framework Core
-- **Data and tools:** PostgreSQL, Docker, Git, GitHub
+<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,cs,dotnet,postgres,docker,git,github&perline=12" alt="Angular, TypeScript, JavaScript, HTML, CSS, Sass, C#, .NET, PostgreSQL, Docker, Git, GitHub">
 
 ## Get in touch
 
