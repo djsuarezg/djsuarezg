@@ -1,14 +1,23 @@
 # Hi, I'm Damián 👋
 
-Full-Stack Software Engineer from Ecuador. I build web apps with Angular, TypeScript and C#/.NET, and I'm looking for my next software engineering role.
+Full-Stack Software Engineer from Ecuador. I build web apps with Angular, React, TypeScript and C#/.NET, and I'm looking for my next software engineering role.
 
-## What I'm working on
+## Projects
 
 **[SorterHome](https://github.com/djsuarezg/sorter-home)**: a web app to plan storage rooms on a real-scale floor plan, stack containers and track every item inside them.
 
 - Frontend: Angular, TypeScript, SVG
 - Backend: ASP.NET Core (.NET 10), PostgreSQL, Entity Framework Core, Docker
 - Next: connecting both sides, CI with GitHub Actions and deploy to Azure
+
+**[Viaja con Daniela](https://www.viajacondanielapr.com)**: a website I built for a travel agency. It has a public landing page with a photo slideshow, a trips carousel and trip detail pages, plus an admin panel with login where the owner creates, orders and edits trips and uploads images.
+
+- Next.js, React, TypeScript, Tailwind CSS
+- Prisma with PostgreSQL (Neon), image storage with Vercel Blob
+- Deployed on Vercel
+
+[![Viaja con Daniela](images/viajacondanielapr.png)](https://www.viajacondanielapr.com)
+
 
 ## Background
 
