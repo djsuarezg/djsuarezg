@@ -18,7 +18,7 @@ I work in a warehouse operation, where I started out in a support role. While th
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass" alt="Angular, TypeScript, JavaScript, HTML, CSS, Sass">
+<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass" alt="Angular, TypeScript, JavaScript, HTML, CSS">
 
 **Backend**
 
