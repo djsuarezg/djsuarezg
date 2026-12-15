@@ -1,4 +1,4 @@
-# Hi, I'm Damián 👋
+# Hi, I'm Damián <img src="images/robot-hand.svg" height="64" align="middle" alt="Waving robot hand">
  
 Full-Stack Software Engineer from Ecuador. I build web apps with Angular, React, TypeScript and C#/.NET, and I'm looking for my next software engineering role.
  
