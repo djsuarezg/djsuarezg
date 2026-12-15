@@ -5,17 +5,22 @@ Full-Stack Software Engineer from Ecuador. I build web apps with Angular, TypeSc
 ## What I'm working on
 
 **[SorterHome](https://github.com/djsuarezg/sorter-home)**: a web app to plan storage rooms on a real-scale floor plan, stack containers and track every item inside them.
+
 - Frontend: Angular, TypeScript, SVG
 - Backend: ASP.NET Core (.NET 10), PostgreSQL, Entity Framework Core, Docker
 - Next: connecting both sides, CI with GitHub Actions and deploy to Azure
 
+## Background
+
+I work in a warehouse operation, where I started out in a support role. While there, I built Excel/VBA tools that automated how packed items and employee clock-in/out times were recorded, which made the quality-control team's work faster and less error-prone, and I also worked on a payroll module. I also learned warehouse conveyor control software and got used to spotting bottlenecks and proposing process improvements. That hands-on view of real operations is what led me to build SorterHome, a tool for organizing physical storage.
+
 ## Tech stack
 
-**Frontend:** Angular, TypeScript, JavaScript, HTML, SCSS
-**Backend:** C#, ASP.NET Core, Entity Framework Core
-**Data and tools:** PostgreSQL, Docker, Git, GitHub
+- **Frontend:** Angular, TypeScript, JavaScript, HTML, SCSS
+- **Backend:** C#, ASP.NET Core, Entity Framework Core
+- **Data and tools:** PostgreSQL, Docker, Git, GitHub
 
 ## Get in touch
 
-- LinkedIn: [your profile](https://www.linkedin.com/in/TU-PERFIL)
-- Email: TU-CORREO@ejemplo.com
+- LinkedIn: https://www.linkedin.com/in/damianjosuesuarezgarcia/
+- Email: damian20002010@live.com
