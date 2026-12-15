@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Damián 👋
 
-<!--
-**djsuarezg/djsuarezg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Software Engineer from Ecuador. I build web apps with Angular, TypeScript and C#/.NET, and I'm looking for my next software engineering role.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[SorterHome](https://github.com/djsuarezg/sorter-home)**: a web app to plan storage rooms on a real-scale floor plan, stack containers and track every item inside them.
+- Frontend: Angular, TypeScript, SVG
+- Backend: ASP.NET Core (.NET 10), PostgreSQL, Entity Framework Core, Docker
+- Next: connecting both sides, CI with GitHub Actions and deploy to Azure
+
+## Tech stack
+
+**Frontend:** Angular, TypeScript, JavaScript, HTML, SCSS
+**Backend:** C#, ASP.NET Core, Entity Framework Core
+**Data and tools:** PostgreSQL, Docker, Git, GitHub
+
+## Get in touch
+
+- LinkedIn: [your profile](https://www.linkedin.com/in/TU-PERFIL)
+- Email: TU-CORREO@ejemplo.com
